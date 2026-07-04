@@ -135,7 +135,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 st.markdown(
-    '<div class="sub-title">BERT-upgraded semantic resume matching with skill extraction, structured insights, and premium UI.</div>',
+    '<div class="sub-title">BERT-upgraded semantic resume matching with skill extraction.</div>',
     unsafe_allow_html=True
 )
 
