@@ -1,64 +1,172 @@
-# 🧠 JenneCore ML – Resume Analyzer
-
-JenneCore ML is a recruiter-facing NLP and ML project that analyzes how well a resume matches a target job description using both lexical and semantic similarity.
-
-This application allows users to upload a resume in PDF format, paste a job description, and receive structured insights such as:
-
-- BERT match score
-- TF-IDF match score
-- resume skills found
-- missing job skills
-- extra resume skills
-- improvement suggestions
-
-Built with **Python, Scikit-learn, Sentence Transformers, and Streamlit**, this project is designed as a portfolio-ready Machine Learning application with a premium dark UI.
+# 🧠 JenneCoreML 🔥
+AI-Powered Resume Analyzer using Machine Learning & NLP
 
 ---
 
-## 🚀 Features
+## 🌐 Live App
+👉 https://jennecoreml.streamlit.app/
 
-- Upload resume in **PDF format**
-- Paste a target **job description**
-- Extract text from PDF automatically
-- Clean and preprocess text using NLP
-- Calculate **BERT semantic similarity**
-- Calculate **TF-IDF lexical similarity**
-- Extract technical skills from resume and job description
-- Identify **missing job skills**
-- Show **extra resume skills**
-- Generate detailed **suggestions**
-- Premium **dark-themed Streamlit UI**
+---
+
+## 🚀 Overview
+
+JenneCoreML is an intelligent **AI-powered Resume Analyzer** that evaluates resumes using **Natural Language Processing (NLP)** and **Machine Learning** techniques to provide comprehensive insights into resume quality.
+
+The application analyzes resume content, identifies strengths and weaknesses, extracts key information, predicts job categories, estimates ATS compatibility, and provides personalized recommendations to improve employability.
+
+Built using **Python, Streamlit, Scikit-learn, NLP, and Machine Learning**, JenneCoreML offers an intuitive and recruiter-friendly experience for job seekers.
+
+---
+
+## ✨ Features
+
+📄 Upload PDF resumes instantly  
+🤖 AI-powered resume analysis  
+📊 ATS compatibility score prediction  
+🧠 NLP-based resume parsing  
+🏷️ Automatic job category prediction  
+📌 Skill extraction and analysis  
+📈 Resume quality assessment  
+💡 Personalized improvement suggestions  
+📚 Keyword optimization recommendations  
+⚡ Fast Machine Learning predictions  
+🎨 Modern Streamlit UI  
+🚀 Deployed on Streamlit Cloud
+
+---
+
+## 🧠 How It Works
+
+```
+User Uploads Resume (PDF)
+            ↓
+Resume Text Extraction
+            ↓
+Text Cleaning & Preprocessing
+            ↓
+NLP Feature Extraction (TF-IDF)
+            ↓
+Machine Learning Model Prediction
+            ↓
+Resume Analysis
+            ↓
+ATS Score + Job Category +
+Skills + Recommendations
+```
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Python**
-- **Pandas**
-- **NumPy**
-- **Scikit-learn**
-- **PyPDF2**
-- **Sentence Transformers**
-- **BERT embeddings**
-- **Streamlit**
+| Layer | Technology |
+|--------|------------|
+| Frontend | Streamlit |
+| Backend | Python |
+| Machine Learning | Scikit-learn |
+| NLP | NLTK, TF-IDF |
+| Data Processing | Pandas, NumPy |
+| PDF Processing | PyPDF2 / pdfplumber |
+| Model Serialization | Pickle |
+| Deployment | Streamlit Cloud |
 
 ---
 
 ## 📂 Project Structure
 
-```bash
-JenneCore-ML-Resume-Analyzer/
+```
+JenneCoreML/
 │
 ├── app.py
-├── utils.py
+├── model.pkl
+├── vectorizer.pkl
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-├── assets/
-│   └── screenshots/
-│       ├── home.png
-│       ├── result.png
-│       └── suggestions.png
-└── sample_data/
-    ├── sample_resume.pdf
-    └── sample_job_description.txt
+├── sample_resume.pdf
+└── assets/
+```
+
+---
+
+## ⚙️ Setup & Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/JenneCoreML.git
+cd JenneCoreML
+```
+
+---
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### 3. Download Model Files
+
+Ensure the following trained files are available in the project directory:
+
+```
+model.pkl
+vectorizer.pkl
+```
+
+---
+
+### 4. Run the application
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## 📊 Machine Learning Pipeline
+
+```
+Resume Dataset
+      ↓
+Data Cleaning
+      ↓
+Text Preprocessing
+      ↓
+TF-IDF Vectorization
+      ↓
+Model Training
+      ↓
+Resume Classification
+      ↓
+Prediction & Analysis
+```
+
+---
+
+## 🌐 Deployment
+
+JenneCoreML is deployed using **Streamlit Cloud**.
+
+---
+
+## 📌 Future Enhancements
+
+🤖 BERT-based Resume Analysis  
+🧠 LLM-powered Resume Feedback  
+📊 Resume Similarity Score  
+🎯 Job Description Matching  
+📄 Resume Builder  
+🌍 Multi-language Resume Support  
+📈 Skill Gap Analysis  
+☁️ Cloud Model Deployment
+
+---
+
+## 👨‍💻 Author
+
+**Vijay Kumar Jenne**
+
+---
